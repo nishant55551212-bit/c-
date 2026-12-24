@@ -3,14 +3,17 @@ using namespace std;
 
 int main()
 {
-    int a, b, sum;
+    int a, b;
 
     cout << "Enter two numbers: ";
     cin >> a >> b;
 
-    sum = a + b;
-
-    cout << "Sum = " << sum;
+    if (a > b)
+        cout << "A is largest";
+    else if (b > a)
+        cout << "B is largest";
+    else
+        cout << "Both are equal";
 
     return 0;
 }
