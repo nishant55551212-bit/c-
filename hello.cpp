@@ -1,11 +1,11 @@
 #include<iostream>
+#include<string>
 using namespace std;
-
 int main()
 {
-    const int a = 10;
-    int b = 20;
-    cout << a << endl;
-    cout << b << endl;
+    string name;
+    cout << "Enter your name: ";
+    cin>> name;
+    cout << "Hello " << name  << endl;
     return 0;
 }
