@@ -1,8 +1,11 @@
 #include<iostream>
 using namespace std;
+
 int main()
 {
-cout<<"Hello Nishant" <<endl;
-cout<<"how are you" <<endl;
-return 0;
+    const int a = 10;
+    int b = 20;
+    cout << a << endl;
+    cout << b << endl;
+    return 0;
 }
