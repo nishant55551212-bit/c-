@@ -7,6 +7,6 @@ int main()
   cin>>a;
   cout<<"Enter second number: ";
   cin>>b;
-  cout<<"product is: "<<a*b<<endl;
+  cout<<"Remainder is: "<<b%a<<endl;
   return 0;
 }
