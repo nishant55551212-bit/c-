@@ -1,25 +1,21 @@
 #include <iostream>
+#include <cmath>
 using namespace std;
-
-// Function declaration
-int square(int n);
 
 int main()
 {
-    int num, result;
+    double num, result;
 
     cout << "Enter a number: ";
     cin >> num;
 
-    result = square(num);
+    result = sqrt(num);
+
+    cout << "Square root = " << result << endl;
+
+    result = pow(num, 2);
 
     cout << "Square = " << result;
 
     return 0;
-}
-
-// Function definition
-int square(int n)
-{
-    return n * n;
 }
