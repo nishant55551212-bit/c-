@@ -2,25 +2,24 @@
 using namespace std;
 
 // Function declaration
-int add(int a, int b);
+int square(int n);
 
 int main()
 {
-    int x, y, result;
+    int num, result;
 
-    cout << "Enter two numbers: ";
-    cin >> x >> y;
+    cout << "Enter a number: ";
+    cin >> num;
 
-    // Function call
-    result = add(x, y);
+    result = square(num);
 
-    cout << "Sum = " << result;
+    cout << "Square = " << result;
 
     return 0;
 }
 
 // Function definition
-int add(int a, int b)
+int square(int n)
 {
-    return a + b;
+    return n * n;
 }
