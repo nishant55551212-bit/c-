@@ -3,23 +3,6 @@ using namespace std;
 
 int main()
 {
-if(marks>=90)
-{
-    cout << "Grade: A" << endl;
-}
-else if(marks>=80)
-{
-    cout << "Grade: B" << endl;
-}
-else if(marks>=70)
-{
-    cout << "Grade: C" << endl;
-}
-else if(marks>=60)
-{
-    cout << "Grade: D" << endl;
-}
-else
-{
-    cout << "Grade: F" << endl;
-}
+if(amount<=balance)
+if(amount<=daily_limit)
+if(amount%100==0)
