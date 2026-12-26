@@ -3,10 +3,11 @@ using namespace std;
 
 int main()
 {
-   int i;
-   for (i = 0; i < 15; i++)
+   int i = 0;
+   while (i < 15)
    {
     cout<< i << endl;
+    i++;
    }
     return 0;
 }
